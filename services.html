@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>الحواسي كارز | الخدمات</title>
+
+  <link rel="icon" href="assets/img/logo.png"  />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="stylesheet" href="assets/css/services.css" />
+  <link href="https://cdn.jsdelivr.net/npm/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+</head>
+
+<body>
+
+  <!-- ============================================================
+       شريط التنقل
+       ============================================================ -->
+  <header class="header">
+    <nav class="nav">
+
+      <a href="index.html" class="nav__logo">
+        <img src="assets/img/logo.png" alt="شعار الحواسي كارز" />
+        <span>الحواسي كارز</span>
+      </a>
+
+      <ul class="nav__list" id="nav-list">
+        <li><a href="index.html"    class="nav__link">الرئيسية</a></li>
+        <li><a href="services.html" class="nav__link active">الخدمات</a></li>
+        <li><a href="welcome.html"  class="nav__link">مرحباً بك</a></li>
+        <li><a href="login.html"    class="nav__link">تسجيل الدخول</a></li>
+        <li><a href="signup.html"   class="nav__link">إنشاء حساب</a></li>
+      </ul>
+
+      <button class="nav__toggle" id="nav-toggle" aria-label="فتح القائمة">
+        <i class="bx bx-menu"></i>
+      </button>
+    </nav>
+  </header>
+
+  <!-- ============================================================
+       رأس الصفحة
+       ============================================================ -->
+  <section class="page-hero">
+    <h1 class="page-hero__title">خدماتنا <span>المتميزة</span></h1>
+    <p class="page-hero__sub">كل ما تحتاجه لشراء أو بيع سيارتك في مكان واحد</p>
+  </section>
+
+  <!-- ============================================================
+       الخدمات الرئيسية
+       ============================================================ -->
+  <section class="services" id="services">
+
+    <div class="services__grid">
+
+      <!-- خدمة 1: شراء سيارة -->
+      <div class="service-card" id="card-buy">
+        <div class="service-card__icon-wrap">
+          <i class="bx bx-car service-card__icon"></i>
+        </div>
+        <h3 class="service-card__title">شراء سيارة</h3>
+        <p class="service-card__desc">
+          تصفح مئات السيارات المتاحة بأفضل الأسعار.
+          سيارات جديدة ومستعملة بحالة ممتازة مع ضمان الجودة.
+        </p>
+        <ul class="service-card__list">
+          <li><i class="bx bx-check"></i> فحص شامل لكل سيارة</li>
+          <li><i class="bx bx-check"></i> أسعار شفافة بلا رسوم خفية</li>
+          <li><i class="bx bx-check"></i> ضمان لمدة 6 أشهر</li>
+        </ul>
+        <a href="login.html" class="btn service-card__btn">ابدأ الآن</a>
+      </div>
+
+      <!-- خدمة 2: بيع سيارة -->
+      <div class="service-card" id="card-sell">
+        <div class="service-card__icon-wrap service-card__icon-wrap--accent">
+          <i class="bx bx-transfer-alt service-card__icon"></i>
+        </div>
+        <h3 class="service-card__title">بيع سيارتك</h3>
+        <p class="service-card__desc">
+          أضف إعلان سيارتك مجاناً وتواصل مع آلاف المشترين
+          في جميع أنحاء اليمن.
+        </p>
+        <ul class="service-card__list">
+          <li><i class="bx bx-check"></i> نشر الإعلان مجاناً</li>
+          <li><i class="bx bx-check"></i> وصول لآلاف المشترين</li>
+          <li><i class="bx bx-check"></i> مساعدة في التفاوض</li>
+        </ul>
+        <a href="login.html" class="btn service-card__btn">أضف إعلاناً</a>
+      </div>
+
+      <!-- خدمة 3: تقييم السيارة -->
+      <div class="service-card" id="card-eval">
+        <div class="service-card__icon-wrap">
+          <i class="bx bx-star service-card__icon"></i>
+        </div>
+        <h3 class="service-card__title">تقييم السيارة</h3>
+        <p class="service-card__desc">
+          احصل على تقييم دقيق لسيارتك بناءً على بيانات
+          السوق الحقيقية وحالة السيارة.
+        </p>
+        <ul class="service-card__list">
+          <li><i class="bx bx-check"></i> تقييم فوري ودقيق</li>
+          <li><i class="bx bx-check"></i> مقارنة بالسوق الحالي</li>
+          <li><i class="bx bx-check"></i> تقرير تفصيلي مجاني</li>
+        </ul>
+        <a href="login.html" class="btn service-card__btn">قيّم سيارتك</a>
+      </div>
+
+      <!-- خدمة 4: التمويل -->
+      <div class="service-card" id="card-finance">
+        <div class="service-card__icon-wrap service-card__icon-wrap--accent">
+          <i class="bx bx-money service-card__icon"></i>
+        </div>
+        <h3 class="service-card__title">التمويل والتقسيط</h3>
+        <p class="service-card__desc">
+          احصل على تمويل مناسب لسيارتك بأقل الأقساط
+          وأفضل معدلات الفائدة من شركاء موثوقين.
+        </p>
+        <ul class="service-card__list">
+          <li><i class="bx bx-check"></i> موافقة سريعة خلال 24 ساعة</li>
+          <li><i class="bx bx-check"></i> دفعة أولى منخفضة</li>
+          <li><i class="bx bx-check"></i> مدة سداد تصل لـ 5 سنوات</li>
+        </ul>
+        <a href="login.html" class="btn service-card__btn">استفسر الآن</a>
+      </div>
+
+      <!-- خدمة 5: الفحص -->
+      <div class="service-card" id="card-inspect">
+        <div class="service-card__icon-wrap">
+          <i class="bx bx-search-alt service-card__icon"></i>
+        </div>
+        <h3 class="service-card__title">فحص السيارة</h3>
+        <p class="service-card__desc">
+          احجز موعد فحص شامل لسيارتك مع خبرائنا المعتمدين
+          قبل الشراء أو البيع.
+        </p>
+        <ul class="service-card__list">
+          <li><i class="bx bx-check"></i> فحص 100 نقطة</li>
+          <li><i class="bx bx-check"></i> تقرير مفصّل فوري</li>
+          <li><i class="bx bx-check"></i> خبراء معتمدون</li>
+        </ul>
+        <a href="login.html" class="btn service-card__btn">احجز الآن</a>
+      </div>
+
+      <!-- خدمة 6: نقل الملكية -->
+      <div class="service-card" id="card-transfer">
+        <div class="service-card__icon-wrap service-card__icon-wrap--accent">
+          <i class="bx bx-file service-card__icon"></i>
+        </div>
+        <h3 class="service-card__title">نقل الملكية</h3>
+        <p class="service-card__desc">
+          نتولى جميع إجراءات نقل الملكية بشكل سليم
+          وسريع مع ضمان سلامة كافة الوثائق.
+        </p>
+        <ul class="service-card__list">
+          <li><i class="bx bx-check"></i> إجراءات خلال 24 ساعة</li>
+          <li><i class="bx bx-check"></i> متابعة حتى الإتمام</li>
+          <li><i class="bx bx-check"></i> أسعار شفافة</li>
+        </ul>
+        <a href="login.html" class="btn service-card__btn">اعرف المزيد</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       قسم استدعاء التنفيذ (CTA)
+       ============================================================ -->
+  <section class="cta">
+    <h2 class="cta__title">مستعد للبدء؟</h2>
+    <p class="cta__sub">سجّل الآن وابدأ تجربتك مع الحواسي كارز</p>
+    <a href="signup.html" class="btn">إنشاء حساب مجاني</a>
+  </section>
+
+  <!-- الفوتر -->
+  <footer class="footer">
+    <p>© 2026 <span>الحواسي كارز</span> — جميع الحقوق محفوظة</p>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/services.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <!-- ===== إعدادات الصفحة الأساسية ===== -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>الحواسي كارز | الرئيسية</title>
+
+  <!-- أيقونة التبويب (الشعار) -->
+  <link rel="icon" href="assets/img/logo.png" type="image/png" />
+
+  <!-- ملف الأنماط المشترك -->
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <!-- ملف الأنماط الخاص بهذه الصفحة -->
+  <link rel="stylesheet" href="assets/css/index.css" />
+
+  <!-- أيقونات Boxicons -->
+  <link href="https://cdn.jsdelivr.net/npm/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+</head>
+
+<body>
+
+  <!-- ============================================================
+       شريط التنقل العلوي
+       ============================================================ -->
+  <header class="header">
+    <nav class="nav">
+
+      <!-- الشعار واسم الموقع -->
+      <a href="index.html" class="nav__logo">
+        <img src="assets/img/logo.png" alt="شعار الحواسي كارز" />
+        <span>الحواسي كارز</span>
+      </a>
+
+      <!-- روابط الصفحات -->
+      <ul class="nav__list" id="nav-list">
+        <li><a href="index.html"    class="nav__link active">الرئيسية</a></li>
+        <li><a href="services.html" class="nav__link">الخدمات</a></li>
+        <li><a href="welcome.html"  class="nav__link">مرحباً بك</a></li>
+        <li><a href="login.html"    class="nav__link">تسجيل الدخول</a></li>
+        <li><a href="signup.html"   class="nav__link">إنشاء حساب</a></li>
+      </ul>
+
+      <!-- زر القائمة  للموبايل -->
+      <button class="nav__toggle" id="nav-toggle" aria-label="فتح القائمة">
+        <i class="bx bx-menu"></i>
+      </button>
+    </nav>
+  </header>
+
+    <main>
+
+  <!-- ============================================================
+       قسم Hero — البانر الرئيسي
+       ============================================================ -->
+  <section class="hero" id="home">
+    <div class="hero__content">
+
+      <!-- نص ترحيبي -->
+      <h1 class="hero__title">
+        أفضل سيارة<br />
+        <span>تبدأ من هنا</span>
+      </h1>
+      <p class="hero__desc">
+        الحواسي كارز — وجهتك الأولى لشراء وبيع السيارات المميزة
+        بأفضل الأسعار وأعلى معايير الجودة في اليمن .
+      </p>
+
+      <!-- زر الاستدعاء للتنفيذ -->
+      <div class="hero__btns">
+        <a href="services.html" class="btn">استعرض الخدمات</a>
+        <a href="signup.html"   class="btn btn--outline">أنشئ حسابك</a>
+      </div>
+    </div>
+
+    <!-- صورة السيارة في البانر -->
+    <div class="hero__img">
+      <div class="hero__car-icon">
+         <img src="assets/img/logo.png" alt="شعار الحواسي كارز" />
+        </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       قسم الأرقام والإحصائيات
+       ============================================================ -->
+  <section class="stats">
+    <div class="stats__grid">
+
+      <div class="stats__item">
+        <i class="bx bx-car stats__icon"></i>
+        <h3 class="stats__num">+500</h3>
+        <p>سيارة متاحة</p>
+      </div>
+
+      <div class="stats__item">
+        <i class="bx bx-user-check stats__icon"></i>
+        <h3 class="stats__num">+2000</h3>
+        <p>عميل راضٍ</p>
+      </div>
+
+      <div class="stats__item">
+        <i class="bx bx-store stats__icon"></i>
+        <h3 class="stats__num">+50</h3>
+        <p>معرض موثق</p>
+      </div>
+
+      <div class="stats__item">
+        <i class="bx bx-star stats__icon"></i>
+        <h3 class="stats__num">4.9</h3>
+        <p>تقييم العملاء</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       قسم أبرز السيارات
+       ============================================================ -->
+  <section class="cars" id="cars">
+    <h2 class="section-title">سيارات <span>مميزة</span></h2>
+    <div class="section-line"></div> <!-- خط فاصل زخرفي تحت العنوان -->
+    <p class="section-subtitle">اختر من أفضل السيارات المعروضة لدينا بأسعار تنافسية</p>
+
+    <div class="cars__grid">
+
+      <!--  سيارة 1 -->
+      <div class="car-card">
+        <div class="car-card__img">
+             <img src="assets/img/k5a.jpg" alt="كيا فايف 2015" />
+        </div>
+        <div class="car-card__body">
+          <h3 class="car-card__name">كيا فايف  2015</h3>
+          <p class="car-card__spec">
+            <i class="bx bx-map"></i> تعز المدينة &nbsp;|&nbsp;
+            <i class="bx bx-tachometer"></i> 220,000 كم
+          </p>
+          <div class="car-card__foot">
+            <span class="car-card__price">22,000 ريال</span>
+            <a href="login.html" class="btn">تفاصيل</a>
+          </div>
+        </div>
+      </div>
+
+      <!--  سيارة 2 -->
+      <div class="car-card">
+        <div class="car-card__img">
+          <img src="assets/img/k5r.jpg" alt="كيا فايف 2015" />
+        </div>
+        <div class="car-card__body">
+          <h3 class="car-card__name">كيا فايف 2015</h3>
+          <p class="car-card__spec">
+            <i class="bx bx-map"></i> تعز المدينة  &nbsp;|&nbsp;
+            <i class="bx bx-tachometer"></i> 220,000 كم
+          </p>
+          <div class="car-card__foot">
+            <span class="car-card__price">20,000 ريال</span>
+            <a href="login.html" class="btn">تفاصيل</a>
+          </div>
+        </div>
+      </div>
+
+      <!--  سيارة 3 -->
+      <div class="car-card">
+        <div class="car-card__img">
+          <img src="assets/img/avn.jpg" alt="كيا فايف 2015" />
+        </div>
+        <div class="car-card__body">
+          <h3 class="car-card__name">  افنتي 2012</h3>
+          <p class="car-card__spec">
+            <i class="bx bx-map"></i> تعز المدينة &nbsp;|&nbsp;
+            <i class="bx bx-tachometer"></i> 140,000 كم
+          </p>
+          <div class="car-card__foot">
+            <span class="car-card__price">21,000 ريال</span>
+            <a href="login.html" class="btn">تفاصيل</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       قسم لماذا تختارنا
+       ============================================================ -->
+  <section class="why" id="about">
+    <h2 class="section-title">لماذا <span>الحواسي كارز؟</span></h2>
+    <div class="section-line"></div>
+
+    <div class="why__grid">
+
+      <div class="why__item">
+        <i class="bx bx-shield-check why__icon"></i>
+        <h4>ضمان الجودة</h4>
+        <p>كل سيارة تخضع لفحص شامل قبل العرض</p>
+      </div>
+
+      <div class="why__item">
+        <i class="bx bx-money why__icon"></i>
+        <h4>أسعار تنافسية</h4>
+        <p>أفضل الأسعار مقارنة بالسوق المحلي</p>
+      </div>
+
+      <div class="why__item">
+        <i class="bx bx-support why__icon"></i>
+        <h4>دعم على مدار الساعة</h4>
+        <p>فريق متخصص لمساعدتك في كل وقت</p>
+      </div>
+
+      <div class="why__item">
+        <i class="bx bx-transfer why__icon"></i>
+        <h4>نقل ملكية سريع</h4>
+        <p>إجراءات مبسّطة لنقل الملكية خلال ساعات</p>
+      </div>
+
+    </div>
+  </section>
+
+  </main>
+
+  <!-- ============================================================
+       الفوتر
+       ============================================================ -->
+  <footer class="footer">
+    <p>© 2026 <span>الحواسي كارز</span> — جميع الحقوق محفوظة</p>
+  </footer>
+
+  <!-- ملف الجافاسكريبت المشترك -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+</html>

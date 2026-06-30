@@ -1,0 +1,169 @@
+/* ============================================================
+   الحواسي كارز — login.css
+   الملف: assets/css/login.css
+   الوصف: أنماط صفحة تسجيل الدخول وإنشاء الحساب
+          (يُستخدم في login.html و signup.html)
+   ============================================================ */
+
+/* ===== الحاوية الرئيسية للصفحة ===== */
+.auth-page {
+  min-height: calc(100vh - var(--header-height) - 80px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, var(--color-dark), #16213e);
+  padding: 3rem 1rem;
+}
+
+/* ===== بطاقة النموذج ===== */
+.auth-card {
+  background: var(--color-white);
+  border-radius: 16px;
+  padding: 2.5rem 2rem;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+}
+
+/* ===== رأس البطاقة (شعار + عنوان) ===== */
+.auth-card__header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.auth-card__logo {
+  width: 80px;
+  margin: 0 auto 1rem;
+}
+
+.auth-card__title {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: var(--color-dark);
+  margin-bottom: 0.3rem;
+}
+
+.auth-card__sub {
+  font-size: 0.9rem;
+  color: var(--color-gray);
+}
+
+/* ===== مجموعة الحقل (label + input + error) ===== */
+.form-group {
+  margin-bottom: 1.2rem;
+}
+
+.form-label {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--color-dark);
+  margin-bottom: 0.4rem;
+}
+
+.form-label i {
+  color: var(--color-primary);
+  margin-left: 0.3rem;
+}
+
+/* ===== حقل الإدخال ===== */
+.form-input {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 2px solid #e0e0e0;
+  border-radius: var(--radius);
+  font-family: var(--font-main);
+  font-size: 0.95rem;
+  color: var(--color-dark);
+  transition: var(--transition);
+  outline: none; /* إزالة الحافة عند التركيز */
+}
+
+.form-input:focus {
+  border-color: var(--color-primary); /* حد أحمر عند التركيز */
+}
+
+/* ===== حاوية حقل كلمة المرور مع زر الإظهار ===== */
+.input-wrapper {
+  position: relative;
+}
+
+.input-wrapper .form-input {
+  padding-left: 2.8rem; /* مسافة لزر العين */
+}
+
+.toggle-pass {
+  position: absolute;
+  left: 0.8rem;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1.2rem;
+  color: var(--color-gray);
+  transition: var(--transition);
+}
+
+.toggle-pass:hover {
+  color: var(--color-primary);
+}
+
+/* ===== نص الخطأ تحت الحقل ===== */
+.form-error {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--color-primary);
+  margin-top: 0.3rem;
+  min-height: 1rem;
+}
+
+/* ===== رسالة النجاح أو الفشل العامة ===== */
+.form-message {
+  text-align: center;
+  font-size: 0.9rem;
+  font-weight: 600;
+  padding: 0.6rem;
+  border-radius: var(--radius);
+  margin-bottom: 1rem;
+  display: none; /* مخفية حتى يُرسل النموذج */
+}
+
+.form-message.success {
+  background: #d4edda;
+  color: #155724;
+  display: block;
+}
+
+.form-message.error {
+  background: #f8d7da;
+  color: #721c24;
+  display: block;
+}
+
+/* ===== زر يمتد على كامل العرض ===== */
+.btn--full {
+  width: 100%;
+  margin-top: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+/* ===== رابط التبديل بين تسجيل الدخول والتسجيل ===== */
+.auth-card__switch {
+  text-align: center;
+  margin-top: 1.5rem;
+  font-size: 0.9rem;
+  color: var(--color-gray);
+}
+
+.auth-card__switch a {
+  color: var(--color-primary);
+  font-weight: 700;
+}
+
+.auth-card__switch a:hover {
+  text-decoration: underline;
+}

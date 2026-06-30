@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>الحواسي كارز | مرحباً بك</title>
+
+  <link rel="icon" href="assets/img/logo.png" type="image/png" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="stylesheet" href="assets/css/welcome.css" />
+  <link href="https://cdn.jsdelivr.net/npm/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+</head>
+
+<body>
+
+  <!-- ============================================================
+       شريط التنقل
+       ============================================================ -->
+  <header class="header">
+    <nav class="nav">
+
+      <a href="index.html" class="nav__logo">
+        <img src="assets/img/logo.png" alt="شعار الحواسي كارز" />
+        <span>الحواسي كارز</span>
+      </a>
+
+      <ul class="nav__list" id="nav-list">
+        <li><a href="index.html"    class="nav__link">الرئيسية</a></li>
+        <li><a href="services.html" class="nav__link">الخدمات</a></li>
+        <li><a href="welcome.html"  class="nav__link active">مرحباً بك</a></li>
+        <li><a href="login.html"    class="nav__link">تسجيل الدخول</a></li>
+        <li><a href="signup.html"   class="nav__link">إنشاء حساب</a></li>
+      </ul>
+
+      <button class="nav__toggle" id="nav-toggle" aria-label="فتح القائمة">
+        <i class="bx bx-menu"></i>
+      </button>
+    </nav>
+  </header>
+
+  <!-- ============================================================
+       قسم الترحيب الرئيسي
+       ============================================================ -->
+  <main>
+
+    <section class="welcome-hero">
+      <div class="welcome-hero__content">
+
+        <!-- شعار كبير -->
+        <img src="assets/img/logo.png" alt="الشعار" class="welcome-hero__logo" />
+
+        <!-- عنوان الترحيب -->
+        <h1 class="welcome-hero__title">
+          أهلاً وسهلاً <span id="user-name">بك</span> 👋
+        </h1>
+        <p class="welcome-hero__sub">
+          يسعدنا انضمامك إلى الحواسي كارز — استعرض أفضل السيارات والخدمات المتاحة
+        </p>
+
+        <!-- أزرار الاستكشاف -->
+        <div class="welcome-hero__btns">
+          <a href="index.html"    class="btn">🏠 الصفحة الرئيسية</a>
+          <a href="services.html" class="btn btn--outline-dark">⚙️ استعرض الخدمات</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         كروت مختصرة للخدمات
+         ============================================================ -->
+    <section class="quick-cards">
+      <h2 class="section-title">ماذا تريد <span>أن تفعل؟</span></h2>
+      <div class="section-line"></div> <!-- خط فاصل زخرفي تحت العنوان -->
+
+      <div class="quick-cards__grid">
+
+        <a href="index.html#cars" class="q-card">
+          <i class="bx bx-car q-card__icon"></i>
+          <h4>تصفح السيارات</h4>
+          <p>اكتشف مئات السيارات المعروضة</p>
+        </a>
+
+        <a href="services.html" class="q-card">
+          <i class="bx bx-wrench q-card__icon"></i>
+          <h4>الخدمات</h4>
+          <p>بيع وشراء وتقييم وتمويل</p>
+        </a>
+
+        <a href="index.html#about" class="q-card">
+          <i class="bx bx-info-circle q-card__icon"></i>
+          <h4>عن الشركة</h4>
+          <p>تعرّف على قصة ورؤية الحواسي كارز</p>
+        </a>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- الفوتر -->
+  <footer class="footer">
+    <p>© 2026  <span>الحواسي كارز</span> — جميع الحقوق محفوظة</p>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/welcome.js"></script>
+
+</body>
+</html>

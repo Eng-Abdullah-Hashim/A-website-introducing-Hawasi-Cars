@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>الحواسي كارز | إنشاء حساب</title>
+
+  <link rel="icon" href="assets/img/logo.png"  />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="stylesheet" href="assets/css/login.css" /><!-- نفس CSS تسجيل الدخول -->
+  <link rel="stylesheet" href="assets/css/signup.css" /><!-- إضافات خاصة بالتسجيل -->
+  <link href="https://cdn.jsdelivr.net/npm/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+</head>
+
+<body>
+
+  <!-- ============================================================
+       شريط التنقل
+       ============================================================ -->
+  <header class="header">
+    <nav class="nav">
+
+      <a href="index.html" class="nav__logo">
+        <img src="assets/img/logo.png" alt="شعار الحواسي كارز" />
+        <span>الحواسي كارز</span>
+      </a>
+
+      <ul class="nav__list" id="nav-list">
+        <li><a href="index.html"    class="nav__link">الرئيسية</a></li>
+        <li><a href="services.html" class="nav__link">الخدمات</a></li>
+        <li><a href="welcome.html"  class="nav__link">مرحباً بك</a></li>
+        <li><a href="login.html"    class="nav__link">تسجيل الدخول</a></li>
+        <li><a href="signup.html"   class="nav__link active">إنشاء حساب</a></li>
+      </ul>
+
+      <button class="nav__toggle" id="nav-toggle" aria-label="فتح القائمة">
+        <i class="bx bx-menu"></i>
+      </button>
+    </nav>
+  </header>
+
+  <!-- ============================================================
+       نموذج إنشاء الحساب
+       ============================================================ -->
+  <main class="auth-page">
+
+    <div class="auth-card">
+
+      <!-- رأس البطاقة -->
+      <div class="auth-card__header">
+        <img src="assets/img/logo.png" alt="الشعار" class="auth-card__logo" />
+        <h1 class="auth-card__title">إنشاء حساب جديد</h1>
+        <p class="auth-card__sub">انضم إلى عائلة الحواسي كارز الآن</p>
+      </div>
+
+      <!-- نموذج التسجيل -->
+      <form id="signup-form" class="auth-form" novalidate>
+
+        <!-- الاسم الكامل -->
+        <div class="form-group">
+          <label class="form-label" for="fullname">
+            <i class="bx bx-user"></i> الاسم الكامل
+          </label>
+          <input
+            type="text"
+            id="fullname"
+            class="form-input"
+            placeholder="أدخل اسمك الكامل"
+            required
+          />
+          <span class="form-error" id="name-error"></span>
+        </div>
+
+        <!-- البريد الإلكتروني -->
+        <div class="form-group">
+          <label class="form-label" for="email">
+            <i class="bx bx-envelope"></i> البريد الإلكتروني
+          </label>
+          <input
+            type="email"
+            id="email"
+            class="form-input"
+            placeholder="example@email.com"
+            required
+          />
+          <span class="form-error" id="email-error"></span>
+        </div>
+
+        <!-- رقم الجوال -->
+        <div class="form-group">
+          <label class="form-label" for="phone">
+            <i class="bx bx-phone"></i> رقم الجوال
+          </label>
+          <input
+            type="tel"
+            id="phone"
+            class="form-input"
+            placeholder="+967XXXXXXXX"
+            required
+          />
+          <span class="form-error" id="phone-error"></span>
+        </div>
+
+        <!-- كلمة المرور -->
+        <div class="form-group">
+          <label class="form-label" for="password">
+            <i class="bx bx-lock-alt"></i> كلمة المرور
+          </label>
+          <div class="input-wrapper">
+            <input
+              type="password"
+              id="password"
+              class="form-input"
+              placeholder="6 أحرف على الأقل"
+              required
+            />
+            <button type="button" class="toggle-pass" id="toggle-pass">
+              <i class="bx bx-show" id="eye-icon"></i>
+            </button>
+          </div>
+          <span class="form-error" id="pass-error"></span>
+        </div>
+
+        <!-- شريط قوة كلمة المرور -->
+        <div class="strength-bar" id="strength-bar">
+          <div class="strength-bar__fill" id="strength-fill"></div>
+        </div>
+        <p class="strength-label" id="strength-label"></p>
+
+        <!-- رسالة النجاح أو الخطأ -->
+        <div class="form-message" id="form-message"></div>
+
+        <!-- زر الإرسال -->
+        <button type="submit" class="btn btn--full">
+          <i class="bx bx-user-plus"></i> إنشاء الحساب
+        </button>
+
+      </form>
+
+      <p class="auth-card__switch">
+        لديك حساب بالفعل؟
+        <a href="login.html">سجّل دخولك</a>
+      </p>
+
+    </div>
+
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 <span>الحواسي كارز</span> — جميع الحقوق محفوظة</p>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/login.js"></script><!-- إعادة استخدام إظهار كلمة المرور -->
+  <script src="assets/js/signup.js"></script>
+
+</body>
+</html>

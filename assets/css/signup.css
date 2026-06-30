@@ -1,0 +1,30 @@
+/* ============================================================
+   الحواسي كارز — signup.css
+   الملف: assets/css/signup.css
+   الوصف: أنماط إضافية خاصة بصفحة إنشاء الحساب
+          (شريط قوة كلمة المرور)
+   ============================================================ */
+
+/* ===== شريط قوة كلمة المرور ===== */
+.strength-bar {
+  height: 6px;
+  background: #e0e0e0;
+  border-radius: 3px;
+  margin: 0.4rem 0 0.2rem;
+  overflow: hidden;
+}
+
+.strength-bar__fill {
+  height: 100%;
+  width: 0%;                    /* يبدأ بالعرض صفر */
+  border-radius: 3px;
+  transition: width 0.4s ease, background 0.4s ease;
+}
+
+/* تسمية نصية لقوة كلمة المرور */
+.strength-label {
+  font-size: 0.78rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  min-height: 1rem;
+}
